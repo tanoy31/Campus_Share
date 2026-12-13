@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusShare — DBMS Lab MVP
 
 A basic PHP + MySQL local-host project for student-to-student resource sharing.
@@ -32,3 +33,6 @@ A basic PHP + MySQL local-host project for student-to-student resource sharing.
 - Default XAMPP MySQL settings are assumed: host localhost, user root, blank password.
 - If your MySQL root password is different, edit `config/database.php`.
 - The lab MVP intentionally keeps the UI and workflow basic. The later real-world version can add image uploads, email notifications, QR handover, expiry automation, admin moderation, ratings, disputes, queueing, and stronger security.
+=======
+# Campus_Share
+>>>>>>> a2a4c77dd1cd40f59bd0a33ecc2d4e4c5425caa2
